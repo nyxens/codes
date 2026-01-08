@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DiceGame</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="Start">
+    <h3>Dice Rolling Game</h3>
+    <label>Players (2 to 10): </label>
+    <select id="players">
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+    </select>
+    <br><br>
+    <button onclick="startgame()">Start Game</button>
+</div>
+<div id="Game" class="hidden">
+    <h2 id="currentturn"></h2>
+    <div class="timer">Time Left: <span id="timer">60</span> sec</div>
+    <div class="dice">
+        <img id="dicedisplay" src="dice0.png" width="40px">
+    </div>
+    <div class="scoreboard" id="scoreboard"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

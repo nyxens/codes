@@ -1,0 +1,51 @@
+    #Start{
+        text-align: center;
+    }
+    h1, h2 {
+        text-align: center;
+    }
+    .hidden {
+        display: none;
+    }
+    .scoreboard {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+        justify-content: center;
+    }
+
+    .playercard {
+        background: white;
+        padding: 5px;
+        width: 200px;
+        border-radius: 6px;
+    }
+
+    .active {
+        border: 2px solid rgb(0, 0, 0);
+    }
+
+    .dice {
+        font-size: 60px;
+        text-align: center;
+        margin: 10px 0;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 8px;
+    }
+
+    th, td {
+        border: 1px solid #ccc;
+        padding: 4px;
+        text-align: center;
+        font-size: 12px;
+    }
+
+    .timer {
+        color: rgb(0, 0, 0);
+        font-weight: bold;
+        text-align: center;
+    }
